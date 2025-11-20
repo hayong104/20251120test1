@@ -28,17 +28,26 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  font-family: 'Segoe UI', 'Apple SD Gothic Neo', Arial, sans-serif;
+  background: linear-gradient(135deg, #f9f7f7 0%, #e0c3fc 100%);
+  color: #444;
 }
 
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+  color: #a3b18a;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 
 #app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+  max-width: 600px;
+  margin: 60px auto;
+  background: rgba(255,255,255,0.85);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+  padding: 2.5rem 2rem 2rem 2rem;
   text-align: center;
 }
 
@@ -65,21 +74,18 @@ h1 {
 
 button {
   border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
+  border: none;
+  padding: 0.7em 1.5em;
   font-size: 1em;
   font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
+  background: #f6d6ad;
+  color: #444;
+  box-shadow: 0 2px 8px rgba(163, 177, 138, 0.08);
   cursor: pointer;
-  transition: border-color 0.25s;
+  transition: background 0.2s;
 }
 button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+  background: #e0c3fc;
 }
 
 @media (prefers-color-scheme: light) {
