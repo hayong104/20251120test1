@@ -1,0 +1,29 @@
+/* 파스텔톤의 차분한 디자인 스타일 */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f7f7; /* 부드러운 파스텔톤 배경 */
+  color: #333333; /* 차분한 텍스트 색상 */
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #6c757d; /* 차분한 회색 톤 */
+  text-align: center;
+  margin-top: 20px;
+}
+
+p {
+  color: #495057; /* 텍스트에 약간의 대비 추가 */
+  text-align: center;
+  line-height: 1.6;
+}
+
+a {
+  color: #007bff; /* 파스텔 블루 */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
